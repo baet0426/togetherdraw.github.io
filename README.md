@@ -2,7 +2,7 @@
 
 친구들과 분단별로 그림을 이어 그리고, 마지막 친구가 무엇을 그렸는지 맞히는 교실 그림 게임이에요.
 
-👉 **게임 주소: https://아이디.github.io/**
+👉 **게임 주소: https://baet0426.github.io/togetherdraw.github.io/**
 
 ![릴레이쓱쓱](bae.png)
 
